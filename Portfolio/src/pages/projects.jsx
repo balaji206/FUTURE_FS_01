@@ -234,7 +234,7 @@ function App() {
       image: "/src/assets/game.png",
     },
     {
-      title: "Mahal Booking",
+      title: "Book Your Space",
       description:
         "A full-featured platform for booking wedding mahals and party halls with filtering and real-time availability.",
       link: "https://hallify-z12v-git-frontend-deploy-balaji-ss-projects-d86c23e4.vercel.app/",
@@ -265,7 +265,7 @@ function App() {
     <section id="projects" className="min-h-screen pt-28 px-6 bg-black font-sans">
       <div className="max-w-7xl mx-auto">
         <h2 className="text-4xl font-extrabold mb-10 text-center text-cyan-400">
-          My Portfolio Projects
+          My Projects
         </h2>
 
         {!isGsapLoaded && (

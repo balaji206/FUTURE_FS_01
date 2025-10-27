@@ -105,33 +105,33 @@ function About() {
     );
   }
 
-  // --- UPDATED TIMELINE DATA ---
-  const timelineItems = [
-    { 
-        year: "2024 - Present", 
-        title: "B.Tech/B.E. Student", 
-        company: "2nd Year College", 
-        desc: "Deep diving into Fullstack Development, System Design, and competitive programming. Excelling in data structures and algorithm analysis." 
-    },
-    { 
-        year: "2023 - 2024", 
-        title: "Fullstack E-commerce Project", 
-        company: "Major Personal Project", 
-        desc: "Designed and implemented a scalable e-commerce platform using React, Node.js, and MongoDB, handling secure user authentication." 
-    },
-    { 
-        year: "2021 - 2022", 
-        title: "High School Graduation (12th)", 
-        company: "School Name", 
-        desc: "Completed schooling with a focus on Computer Science and Mathematics, building foundational logic and problem-solving skills." 
-    },
-    { 
-        year: "2020 - 2021", 
-        title: "Foundational Learning", 
-        company: "Initial Coding Projects", 
-        desc: "Developed first web projects (HTML/CSS/JS) and started exploring Python for introductory programming concepts." 
-    },
-  ];
+const timelineItems = [
+  { 
+    year: "2024 - Present", 
+    title: "B.Tech/B.E. Student", 
+    company: "2nd Year College", 
+    desc: "Deep diving into Fullstack Development, System Design, and competitive programming. Excelling in data structures and algorithm analysis." 
+  },
+  { 
+    year: "Mar 2024", 
+    title: "Book Your Space ", 
+    company: "Personal Project", 
+    desc: "Developed 'Book Your Space', a Mahal-booking focused web application designed to help users easily discover and book wedding halls and event venues. Implemented using modern fullstack technologies and secure API integrations." 
+  },
+  { 
+    year: "Dec 2024", 
+    title: "Care Connect", 
+    company: "Personal Project", 
+    desc: "Developed 'Care Connect', a healthcare-focused web application designed to connect patients with medical professionals efficiently. Implemented using modern fullstack technologies and secure API integrations."
+  },
+  { 
+    year: "2022 - 2024", 
+    title: "High School Graduation", 
+    company: "Karaikudi Maharishi Vidya Mandir", 
+    desc: "Completed schooling with a focus on Computer Science and Mathematics, building foundational logic and problem-solving skills." 
+  },
+];
+
   // --- END UPDATED TIMELINE DATA ---
 
   return (
