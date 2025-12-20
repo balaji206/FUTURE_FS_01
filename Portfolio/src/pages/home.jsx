@@ -1,7 +1,11 @@
 import { useEffect } from "react";
-import * as AOS from "aos"; // ✅ correct way in Vite
+import * as AOS from "aos"; 
 import "aos/dist/aos.css";
 import video from "../assets/bg-video.mp4";
+// Import your components
+import DecryptedText from "./DecryptedText"; 
+import TextType from "./TextType"; 
+import Mobile from '../assets/mobile-development.png'
 
 function Home() {
   useEffect(() => {
@@ -25,30 +29,47 @@ function Home() {
 
       {/* Overlay for readability */}
       <div className="absolute inset-0 bg-black/50 z-0"></div>
-{/* Hero Content */}
-{/* Hero Content */}
-<div
-  className="relative z-10 max-w-2xl p-8 rounded-xl bg-white/5 backdrop-blur-sm space-y-6"
-  style={{ fontFamily: 'Rajdhani, sans-serif' }}
->
-  {/* Social Links */}
-  <div className="flex justify-center gap-4">{/* Social Links */}</div>
 
-  <h1 className="text-2xl md:text-3xl font-extrabold leading-tight text-white">
-    Hi, I'm <span className="text-indigo-500">Balaji</span>
-  </h1>
+      {/* Hero Content */}
+      <div
+        className="relative z-10 max-w-2xl p-8 rounded-xl bg-white/5 backdrop-blur-sm space-y-6"
+        style={{ fontFamily: 'Rajdhani, sans-serif' }}
+      >
+        <h1 className="text-2xl md:text-3xl font-extrabold leading-tight text-white">
+          Hi, I'm <span className="text-indigo-500">Balaji</span>
+        </h1>
 
-  <p className="text-xl md:text-2xl text-gray-200">
-    Fullstack Web Developer 💻
-  </p>
+        {/* 👇 Replaced static text with Typing Effect */}
+        <div className="text-xl md:text-2xl text-gray-200 font-semibold h-[2rem] flex items-center justify-center">
+          <TextType 
+            text={[
+              "Fullstack Web Developer 💻", 
+              "Mobile App Developer 📱"
+            ]}
+            typingSpeed={100}
+            deletingSpeed={50}
+            pauseDuration={2000}
+            loop={true}
+            showCursor={true}
+            cursorCharacter="|"
+          />
+        </div>
 
-  <p className="text-base md:text-lg text-gray-300 leading-relaxed">
-    I build modern, responsive web applications with a focus on seamless user experiences and clean, efficient code.
-  </p>
-</div>
-
-
-
+        {/* 👇 Decrypted Description */}
+        <div className="text-base md:text-lg text-gray-300 leading-relaxed">
+          <DecryptedText
+            text="I build modern, responsive web applications with a focus on seamless user experiences and clean, efficient code."
+            animateOn="view"
+            revealDirection="start"
+            speed={50}
+            maxIterations={20}
+            characters="ABCD1234!?"
+            className="text-gray-300" 
+            parentClassName="all-letters"
+            encryptedClassName="text-indigo-400" 
+          />
+        </div>
+      </div>
 
       {/* Background Lottie */}
       <dotlottie-player
